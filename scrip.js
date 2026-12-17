@@ -1,3 +1,4 @@
+
 // PORTAFOLIO JSC - JavaScript
 
 document.addEventListener("DOMContentLoaded", () => {
